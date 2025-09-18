@@ -1,0 +1,53 @@
+.topSection{
+    margin-top:30px;
+    margin-bottom:30px;
+    display: flex;
+    gap:50px;
+}
+.topContent{
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+    flex:1;
+}
+.blogTitle{
+    font-size:30px;
+}
+.info{
+    font-size:18px;
+
+}
+.blogOwner{
+    display: flex;
+    gap:10px;
+    align-items:center;
+}
+.ownerImgContainer{
+    width:50px;
+    height:50px;
+    border:1px solid whitesmoke;
+    border-radius: 50%;
+    position:relative;
+}
+.ownerImg{
+    border-radius: 25px;
+}
+.ownerName{
+    color:aqua;
+}
+.blogImgContainer{
+    flex:1;
+    width:300px;
+    height:250px;
+    position:relative;
+}
+.blogImg{
+
+}
+.bottomSection{
+    gap:10px;
+    margin-bottom:50px;
+}
+.blogDescription{
+    font-size:18px;
+}

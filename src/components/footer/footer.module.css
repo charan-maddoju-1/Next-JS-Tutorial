@@ -1,0 +1,41 @@
+.container{
+    height:60px;
+    /* background-color: rgba(123, 0, 255, 0.695); */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    font-weight:bold;
+    font-size: 24px;
+}
+
+.links{
+    display: flex;
+    align-items: center;
+    gap:20px;
+    /* cursor:pointer; */
+}
+
+.logout{
+    padding:10px;
+    border: none;
+    background-color: rgb(134, 85, 11);
+    border-radius: 6px;
+    color:white;
+    cursor:pointer;
+}
+
+/* .imgContainer{
+    width:15px;
+    height:15px;
+    position:relative;
+} */
+
+.social{
+    display: flex;
+    /* justify-content: space-around; */
+    align-items: center;
+    gap:10px;
+}

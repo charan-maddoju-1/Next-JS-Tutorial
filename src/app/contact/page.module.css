@@ -1,0 +1,55 @@
+.title{
+    margin-bottom:50px;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.cardContainer{
+    display: flex;
+    gap:100px;
+    justify-content: center;
+}
+
+.contactImg{
+    margin-left:50px;
+    animation: move 3s infinite ease alternate;
+}
+
+@keyframes move{
+    from{
+        transform: translateY(-15px);
+    }
+    to{
+        transform: translateY(0px) scale(1.05);
+    }
+}
+
+.contactCard{
+    flex:1;
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+
+.userInput, .userMessage{
+    
+    height:40px;
+    /* outline: none; */
+    border:2px solid rgb(145, 145, 149);
+    border-radius: 5px;
+    background-color: transparent;
+    padding:10px;
+    color:white;
+    font-size:14px;
+}
+.userMessage{
+    font-family:"Roboto";
+    font-size:14px;
+    height: 150px;
+    overflow-y: scroll;
+}
+
+.userMessage::-webkit-scrollbar{
+    display:none;
+}
