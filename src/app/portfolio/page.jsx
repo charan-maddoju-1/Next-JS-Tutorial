@@ -3,6 +3,11 @@ import styles from "./page.module.css"
 import Link from 'next/link'
 import Image from 'next/image'
 
+export const metadata = {
+  title: "Next dev Portfolio",
+  description: "See Our Portfolio.We are excited to share with you.",
+};
+
 const Portfolio = () => {
   return (
     <div className={styles.container}>

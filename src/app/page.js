@@ -3,6 +3,11 @@ import styles from "./page.module.css";
 // import Hero from 'public/hero.png'
 import Button from "@/components/button/Button";
 
+export const metadata = {
+  title: "Next dev",
+  description: "See Our Portfolio.We are excited to share with you.",
+};
+
 export default function Home() {
   return (
     <div className={styles.container}>

@@ -2,21 +2,47 @@ import React from 'react'
 import styles from "./page.module.css"
 import Link from 'next/link'
 import Image from 'next/image'
-const BlogPost = () => {
+// import { useParams } from 'next/navigation'
+
+async function getData(id){
+  const res= await fetch(`http://localhost:3000/api/posts/${id}`,
+    {cache:'no-store'}
+  );
+  if(!res.ok){
+    throw new Error("failed to fetch data");
+  }
+  // console.log(res.json);
+  return res.json();
+}
+
+export async function generateMetadata({params}) {
+  // fetch post information
+  const post = await getData(params.id);
+ 
+  return {
+    title: post.title,
+    description: post.desc,
+  }
+}
+
+
+const BlogPost =async ({params}) => {
+  console.log(params.id);
+  const data=await getData(params.id);
   return (
     <div className={styles.container}>
       <div className={styles.topSection}>
         <div className={styles.topContent}>
           <h1 className={styles.blogTitle}>
-            Blog1
+            {data.title}
           </h1>
           <p className={styles.info}>
-            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quo hic fugiat repudiandae molestias a inventore sint, tempora, dicta nisi accusamus reiciendis doloribus? Aliquid dolore rem temporibus a dicta aut! Delectus?
+            {data.desc}
           </p>
           <div className={styles.blogOwner}>
             <div className={styles.ownerImgContainer}>
               <Image
-               src="/1.png"
+               src={data.img}
                alt="/"
                className={styles.ownerImg}
                fill={true} />
@@ -26,7 +52,7 @@ const BlogPost = () => {
         </div>
         <div className={styles.blogImgContainer}>
           <Image
-          src="/2.png"
+          src={data.img}
           className={styles.blogImg}
           fill={true}
           alt="/"
@@ -35,13 +61,7 @@ const BlogPost = () => {
       </div>
       <div className={styles.bottomSection}>
         <p className={styles.blogDescription}>
-          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Tempore assumenda soluta illum laudantium dolorum tempora reiciendis. Repudiandae, porro magni dolorum animi corporis, eius voluptate, nemo unde dolorem labore reprehenderit magnam?. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Blanditiis rem exercitationem explicabo, alias architecto aspernatur consectetur quas animi vitae iste. Hic, officia culpa. Dolores quaerat voluptate modi, tempore ratione veritatis?
-          <br/>
-          <br/>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse ducimus tenetur quas corporis possimus. Cupiditate quia quae, quas et tenetur autem ex voluptas enim facere a quos recusandae, quam vero.
-          <br/>
-          <br/>
-          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto, dolorum vitae tempore sequi sed a provident. Harum exercitationem laborum mollitia, quo voluptate possimus voluptas. At nobis ea neque culpa doloremque!
+          {data.content}
         </p>
       </div>
     </div>

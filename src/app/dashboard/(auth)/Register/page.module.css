@@ -1,3 +1,38 @@
 .container{
-    background-color: rgb(127, 31, 196);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:20px;
+    /* background-color: rgb(127, 31, 196); */
+}
+.form{
+    width:300px;
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+
+.input{
+    color:#f6f4f4;
+    padding:15px;
+    background-color: transparent;
+    border:2px solid #bbb;
+    border-radius:5px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.button{
+    width:300px;
+    padding:15px;
+    cursor:pointer;
+    background-color: #429e70;
+    border:none;
+    border-radius: 5px;
+    color:#eee;
+    font-weight: bold;
+}
+
+.errLabel{
+    color: rgb(255, 80, 5);
 }

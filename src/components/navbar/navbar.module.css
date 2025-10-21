@@ -8,21 +8,23 @@
 
 .logo{
     font-weight:bold;
-    font-size: 24px;
+    font-size: 25px;
 }
 
 .links{
     display: flex;
     align-items: center;
     gap:20px;
+    font-size:16px;
     /* cursor:pointer; */
 }
 
 .logout{
     padding:10px;
     border: none;
-    background-color: rgb(134, 85, 11);
+    background-color: rgb(45, 138, 98);
     border-radius: 6px;
     color:white;
     cursor:pointer;
+    font-size:14px;
 }

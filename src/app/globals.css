@@ -8,14 +8,25 @@ html,
 body {
   max-width: 100vw;
   overflow-x: hidden;
-  background-color: rgb(29, 29, 34);
-  color:#bbb;
 }
 
 body {
   font-family: var(--font-roboto);
 }
 
+.dark{
+  background-color: rgb(29, 29, 34);
+  color:#bbb;
+}
+
+.light{
+  background-color:#f1f1f1 ;
+  color:#111;
+}
+
+.theme{
+  transition:1s all ease;
+}
 a {
   color: inherit;
   text-decoration: none;
